@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oak &amp; Shingle Family Roofing | Family-Owned Roofers (Sample Design)</title>
+<meta name="description" content="Sample roofing website design. Oak & Shingle Family Roofing is a fictional company.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#faf5ec; --paper:#fffdf8; --sand:#efe5d3; --line:#e2d6c1;
+    --forest:#24452f; --forest-2:#2f5a3d; --clay:#b5562f; --text:#2a2620; --muted:#6c6257;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Source Sans 3",system-ui,sans-serif;background:var(--cream);color:var(--text);line-height:1.6;font-size:18px}
+  a{color:inherit}
+  h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.1;color:var(--forest)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+
+  .sample{background:var(--forest);color:var(--cream);text-align:center;font-size:13px;font-weight:600;padding:6px 12px;letter-spacing:.03em}
+
+  .topline{background:var(--sand);font-size:15px;color:var(--muted)}
+  .topline .wrap{display:flex;justify-content:space-between;gap:12px;padding-block:8px;flex-wrap:wrap}
+  header{position:sticky;top:0;z-index:20;background:rgba(250,245,236,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:74px}
+  .logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .logo b{font-family:Fraunces;font-size:22px;color:var(--forest);line-height:1}
+  .logo small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);font-weight:700}
+  nav{display:flex;gap:24px;font-weight:600;font-size:16px}
+  nav a{text-decoration:none;color:var(--muted)} nav a:hover{color:var(--forest)}
+  .call{display:inline-flex;align-items:center;gap:8px;background:var(--forest);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:999px;white-space:nowrap}
+  .call:hover{background:var(--forest-2)}
+
+  .hero{padding:72px 0 64px}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+  .kicker{color:var(--clay);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:14px}
+  .hero h1{font-size:clamp(40px,6vw,66px);margin:14px 0 18px}
+  .hero p.lead{color:var(--muted);font-size:20px;max-width:520px}
+  .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .btn{display:inline-block;font-weight:700;text-decoration:none;padding:15px 26px;border-radius:999px;font-size:18px}
+  .btn-main{background:var(--clay);color:#fff} .btn-main:hover{background:#9c4826}
+  .btn-line{border:2px solid var(--forest);color:var(--forest)} .btn-line:hover{background:var(--forest);color:#fff}
+
+  .badge-card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:30px;box-shadow:0 20px 50px -30px rgba(36,69,47,.45)}
+  .badge-card .big{font-family:Fraunces;font-size:58px;color:var(--forest);line-height:1}
+  .stars{color:#d99a1e;font-size:22px;letter-spacing:2px}
+  .badge-card hr{border:0;border-top:1px dashed var(--line);margin:20px 0}
+  .warranty{display:flex;gap:16px;align-items:center}
+  .seal{flex:none;width:78px;height:78px;border-radius:50%;border:3px solid var(--clay);display:grid;place-items:center;text-align:center;font-family:Fraunces;color:var(--clay);font-weight:700;line-height:1.05;font-size:15px}
+
+  .house{margin-top:22px}
+
+  section{padding:80px 0}
+  .head{max-width:640px;margin-bottom:36px}
+  .head h2{font-size:clamp(32px,4.4vw,46px)}
+  .head p{color:var(--muted);margin-top:10px}
+  .center{text-align:center;margin-inline:auto}
+
+  .paper{background:var(--paper);border-block:1px solid var(--line)}
+  .reviews{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .review{background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:26px}
+  .review p{font-family:Fraunces;font-size:19px;color:var(--text);margin:10px 0 14px;font-weight:500}
+  .review small{color:var(--muted)}
+
+  .promise{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+  .promise div{border-left:3px solid var(--clay);padding-left:18px}
+  .promise h3{font-size:22px;margin-bottom:6px}
+  .promise p{color:var(--muted);font-size:17px}
+
+  .services{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+  .svc{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:26px;text-decoration:none;transition:transform .15s}
+  .svc:hover{transform:translateY(-3px)}
+  .svc h3{font-size:23px;margin-bottom:6px}
+  .svc p{color:var(--muted);font-size:17px}
+  .svc span{display:inline-block;margin-top:12px;color:var(--clay);font-weight:700}
+
+  .story{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+  .portrait{aspect-ratio:4/3;border-radius:20px;background:linear-gradient(160deg,#cfd9c8,#a8bc9f);display:grid;place-items:center;color:var(--forest);font-weight:600;text-align:center;padding:20px}
+  .story p{color:var(--muted);margin-top:14px}
+
+  .areas{display:flex;flex-wrap:wrap;gap:10px}
+  .areas span{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:600;color:var(--forest)}
+
+  .finance{background:var(--forest);color:#e9efe6;border-radius:24px;padding:40px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+  .finance h2{color:#fff;font-size:36px}
+  .finance p{max-width:520px;margin-top:8px;opacity:.85}
+  .finance .btn{background:#fff;color:var(--forest)}
+
+  .contact{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+  form{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:30px;display:grid;gap:14px}
+  form h3{font-size:26px}
+  label{font-weight:600;font-size:15px;display:grid;gap:6px;color:var(--text)}
+  input,select,textarea{font:inherit;font-size:17px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;width:100%}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--clay);border-color:transparent}
+  form button{border:0;cursor:pointer}
+  .ok{display:none;background:#eaf2e5;border:1px solid var(--forest-2);border-radius:10px;padding:12px;font-size:16px}
+  .note{font-size:14px;color:var(--muted)}
+
+  footer{background:var(--sand);padding:40px 0 110px;color:var(--muted);font-size:15px}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+
+  .mobile-call{display:none}
+  @media (max-width:880px){
+    nav,.topline{display:none}
+    .hero .wrap,.story,.contact{grid-template-columns:1fr}
+    .hero{padding:44px 0}
+    .bar .call span{display:none}
+    section{padding:56px 0}
+    .mobile-call{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:30}
+    .mobile-call a{text-align:center;padding:16px;font-weight:700;text-decoration:none;color:#fff}
+    .mobile-call a:first-child{background:var(--forest)} .mobile-call a:last-child{background:var(--clay)}
+  }
+</style>
+</head>
+<body>
+
+<div class="sample">SAMPLE DESIGN · Oak &amp; Shingle Family Roofing is a fictional company</div>
+
+<div class="topline"><div class="wrap"><span>Family-owned · Licensed &amp; insured · Serving the valley since 2004 (sample)</span><span>Mon–Fri 7–6 · Sat 8–12</span></div></div>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="Oak and Shingle Family Roofing home">
+      <svg width="44" height="40" viewBox="0 0 44 40" aria-hidden="true">
+        <path d="M3 20 22 4l19 16" fill="none" stroke="#b5562f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M22 36V20M22 24c-5 0-8-3-8-7 4 0 8 2 8 7zm0 4c5 0 8-3 8-7-4 0-8 2-8 7z" fill="#24452f"/>
+      </svg>
+      <span><b>Oak &amp; Shingle</b><small>Family Roofing</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#reviews">Reviews</a><a href="#services">Services</a><a href="#family">Our Family</a><a href="#area">Areas</a><a href="#estimate">Estimate</a>
+    </nav>
+    <a class="call" href="tel:+15550100178">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+      <span>(555) 010-0178</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <div class="kicker">Two generations on your roof</div>
+        <h1>Honest roofing from a family that answers the phone.</h1>
+        <p class="lead">Repairs, full replacements and gutters, with a written warranty and the owner on every job. Free estimates, no pressure.</p>
+        <div class="ctas">
+          <a class="btn btn-main" href="#estimate">Get my free estimate</a>
+          <a class="btn btn-line" href="tel:+15550100178">Call (555) 010-0178</a>
+        </div>
+      </div>
+      <aside class="badge-card" aria-label="Ratings and warranty">
+        <div class="stars">★★★★★</div>
+        <div class="big">4.9</div>
+        <div style="color:var(--muted)">from 212 sample Google reviews</div>
+        <hr>
+        <div class="warranty">
+          <div class="seal">25-yr<br>warranty</div>
+          <div><strong style="color:var(--forest)">Workmanship guaranteed in writing.</strong><br><span style="color:var(--muted);font-size:16px">If our work leaks, we fix it. No fine print.</span></div>
+        </div>
+        <svg class="house" viewBox="0 0 320 90" aria-hidden="true"><path d="M10 80h300" stroke="#e2d6c1" stroke-width="2"/><path d="M60 80V48l50-36 50 36v32" fill="#efe5d3" stroke="#24452f" stroke-width="3"/><path d="M48 52l62-46 62 46" fill="none" stroke="#b5562f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="98" y="56" width="22" height="24" fill="#24452f"/><circle cx="250" cy="52" r="24" fill="#a8bc9f"/><rect x="247" y="60" width="6" height="20" fill="#24452f"/></svg>
+      </aside>
+    </div>
+  </section>
+
+  <section id="reviews" class="paper">
+    <div class="wrap">
+      <div class="head center" style="text-align:center"><h2>Neighbors who'd hire us again</h2><p>Sample reviews shown for design purposes.</p></div>
+      <div class="reviews">
+        <div class="review"><div class="stars">★★★★★</div><p>"Dave came out himself, showed us it was a repair and not a whole new roof. Saved us thousands."</p><small>Sample review · Maple Grove</small></div>
+        <div class="review"><div class="stars">★★★★★</div><p>"Crew was polite, cleaned up every nail, and finished a day early. Felt like family looking after our house."</p><small>Sample review · Fairhaven</small></div>
+        <div class="review"><div class="stars">★★★★★</div><p>"Third roof they've done for our family. Wouldn't call anyone else."</p><small>Sample review · Harlow</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head"><h2>Our family promise</h2></div>
+      <div class="promise">
+        <div><h3>Owner on site</h3><p>A family member walks every job, start to finish.</p></div>
+        <div><h3>Written warranty</h3><p>25 years on workmanship, plus the manufacturer's warranty.</p></div>
+        <div><h3>Straight quotes</h3><p>Repair if it can be repaired. We'll show you photos either way.</p></div>
+        <div><h3>Clean yard</h3><p>Tarps over your plants and a magnet sweep for every nail.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="paper">
+    <div class="wrap">
+      <div class="head"><h2>How we can help</h2></div>
+      <div class="services">
+        <a class="svc" href="#estimate"><h3>Roof replacement</h3><p>Asphalt, architectural and metal roofs installed by our own crew.</p><span>Free estimate →</span></a>
+        <a class="svc" href="#estimate"><h3>Roof repair</h3><p>Leaks, missing shingles, flashing and vents. Fixed right, priced fairly.</p><span>Book a repair →</span></a>
+        <a class="svc" href="#estimate"><h3>Storm damage</h3><p>Free inspection and photo report for your insurance claim.</p><span>Request inspection →</span></a>
+        <a class="svc" href="#estimate"><h3>Gutters &amp; guards</h3><p>Seamless gutters made on site in colors to match your home.</p><span>Get a quote →</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="family">
+    <div class="wrap story">
+      <div class="portrait">Photo of the owner's family and crew goes here<br><small style="font-weight:400">(real photos only on client sites)</small></div>
+      <div>
+        <div class="kicker">Our story</div>
+        <h2 style="font-size:40px;margin-top:10px">Started with one truck and a ladder.</h2>
+        <p>Oak &amp; Shingle began when Dave and Linda (sample names) started fixing roofs for neighbors after a hailstorm. Twenty years later their son runs the crews, and Linda still answers the phone.</p>
+        <p>We're not the biggest roofer in the valley. We'd rather be the one you recommend to your sister.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="area" class="paper">
+    <div class="wrap">
+      <div class="head"><h2>Towns we serve</h2><p>If you're within about 30 minutes of us, we'll come to you.</p></div>
+      <div class="areas"><span>Maple Grove</span><span>Fairhaven</span><span>Harlow</span><span>Ridgeview</span><span>Westbrook</span><span>Stonebridge</span><span>Cedar Point</span><span>Elm Valley</span></div>
+      <p style="margin-top:24px;color:var(--muted);font-size:16px">State-licensed contractor (sample license #000000) · Fully insured · Manufacturer-certified installer</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="finance">
+        <div><h2>Easy monthly payments</h2><p>Financing available with approved credit. Most families pay for a new roof over time instead of all at once.</p></div>
+        <a class="btn" href="#estimate">Ask about financing</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="estimate" class="paper">
+    <div class="wrap contact">
+      <div>
+        <h2 style="font-size:42px">Let's take a look at your roof.</h2>
+        <p style="color:var(--muted);margin-top:14px">Tell us a little and we'll call you back the same day to set up a free estimate.</p>
+        <p style="margin-top:22px">Or call Linda directly: <a href="tel:+15550100178" style="color:var(--clay);font-weight:700">(555) 010-0178</a></p>
+      </div>
+      <form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block';">
+        <h3>Free estimate</h3>
+        <label>Name<input required autocomplete="name"></label>
+        <label>Phone<input required type="tel" autocomplete="tel"></label>
+        <label>Town<input required></label>
+        <label>I need help with
+          <select><option>A repair or leak</option><option>A new roof</option><option>Storm damage</option><option>Gutters</option></select>
+        </label>
+        <button class="btn btn-main" type="submit">Send my request</button>
+        <div class="ok" role="status">Sample design: this form doesn't send anything. On a live site it goes straight to the roofer's phone and inbox.</div>
+        <p class="note">We'll never share your number.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong style="color:var(--forest)">Oak &amp; Shingle Family Roofing</strong> · fictional sample company<br>Licensed &amp; insured · Family-owned</div>
+    <div>© 2026 · Sample website design</div>
+  </div>
+</footer>
+
+<div class="mobile-call">
+  <a href="tel:+15550100178">Call us</a>
+  <a href="#estimate">Free estimate</a>
+</div>
+</body>
+</html>

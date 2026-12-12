@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Summit Ridge Roofing | Storm Damage & Roof Replacement (Sample Design)</title>
+<meta name="description" content="Sample roofing website design. Summit Ridge Roofing is a fictional company.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0d1117; --ink-2:#161c24; --ink-3:#1f2731; --line:#2b3541;
+    --text:#e8edf2; --muted:#9aa7b4; --hot:#ff6b1a; --hot-2:#ff8a47; --sky:#7cc4ff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Barlow,system-ui,sans-serif;background:var(--ink);color:var(--text);line-height:1.55;font-size:17px}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:1.02}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+  .sample{background:var(--hot);color:#111;text-align:center;font-weight:600;font-size:13px;padding:6px 12px;letter-spacing:.04em}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(13,17,23,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Barlow Condensed";font-weight:800;font-size:24px;text-transform:uppercase}
+  .logo svg{flex:none}
+  nav{display:flex;gap:26px;font-weight:500;font-size:15px}
+  nav a{text-decoration:none;color:var(--muted)} nav a:hover{color:var(--text)}
+  .call{display:inline-flex;align-items:center;gap:8px;background:var(--hot);color:#111;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:6px;white-space:nowrap}
+  .call:hover{background:var(--hot-2)}
+
+  .hero{position:relative;overflow:hidden;padding:88px 0 96px;background:
+    radial-gradient(900px 420px at 85% 10%,rgba(124,196,255,.16),transparent 60%),
+    linear-gradient(180deg,#0d1117 0%,#121922 100%)}
+  .hero svg.storm{position:absolute;right:-60px;top:0;width:640px;max-width:70%;opacity:.9;pointer-events:none}
+  .eyebrow{display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:600;color:var(--sky);text-transform:uppercase;letter-spacing:.12em;margin-bottom:18px}
+  .hero h1{font-size:clamp(46px,8vw,92px);max-width:780px}
+  .hero h1 em{font-style:normal;color:var(--hot)}
+  .hero p{max-width:540px;color:var(--muted);font-size:19px;margin:22px 0 32px}
+  .ctas{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;font-family:"Barlow Condensed";font-weight:700;text-transform:uppercase;font-size:21px;letter-spacing:.03em;text-decoration:none;padding:16px 28px;border-radius:6px}
+  .btn-hot{background:var(--hot);color:#111} .btn-hot:hover{background:var(--hot-2)}
+  .btn-ghost{border:2px solid var(--line);color:var(--text)} .btn-ghost:hover{border-color:var(--muted)}
+  .trust{display:flex;flex-wrap:wrap;gap:28px;margin-top:44px;color:var(--muted);font-size:15px}
+  .trust b{display:block;font-family:"Barlow Condensed";font-size:30px;color:var(--text)}
+
+  section{padding:84px 0}
+  .head{max-width:640px;margin-bottom:40px}
+  .head h2{font-size:clamp(36px,5vw,54px)}
+  .head p{color:var(--muted);margin-top:12px}
+
+  .storm-band{background:var(--hot);color:#111;padding:30px 0}
+  .storm-band .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+  .storm-band h3{font-size:30px}
+  .storm-band a{background:#111;color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:6px}
+
+  .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .card{background:var(--ink-2);border:1px solid var(--line);border-radius:10px;padding:28px}
+  .card h3{font-size:26px;margin:14px 0 8px}
+  .card p{color:var(--muted);font-size:16px}
+  .card .ico{width:44px;height:44px;border-radius:8px;background:rgba(255,107,26,.14);display:grid;place-items:center}
+  .card.feature{border-color:var(--hot);background:linear-gradient(180deg,rgba(255,107,26,.1),var(--ink-2))}
+
+  .steps{counter-reset:s;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .step{border-top:3px solid var(--hot);padding-top:18px}
+  .step::before{counter-increment:s;content:"0" counter(s);font-family:"Barlow Condensed";font-weight:800;font-size:44px;color:var(--line)}
+  .step h3{font-size:24px;margin:4px 0 6px} .step p{color:var(--muted);font-size:16px}
+
+  .alt{background:var(--ink-2);border-block:1px solid var(--line)}
+  .reviews{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .review{background:var(--ink);border:1px solid var(--line);border-radius:10px;padding:26px}
+  .stars{color:#ffc53d;letter-spacing:2px;font-size:18px}
+  .review p{margin:12px 0 16px} .review small{color:var(--muted)}
+
+  .split{display:grid;gap:40px;grid-template-columns:1fr 1fr;align-items:start}
+  .areas{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+  .areas span{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:500}
+  .creds{display:grid;gap:12px;margin-top:20px}
+  .creds li{list-style:none;display:flex;gap:12px;align-items:flex-start;background:var(--ink-2);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+  .creds li::before{content:"✓";color:var(--hot);font-weight:800}
+
+  .finance{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;background:linear-gradient(120deg,#1b2531,#121922);border:1px solid var(--line);border-radius:14px;padding:36px}
+  .finance h2{font-size:40px} .finance p{color:var(--muted);max-width:520px;margin-top:8px}
+
+  form{background:var(--ink-2);border:1px solid var(--line);border-radius:14px;padding:30px;display:grid;gap:14px}
+  form h3{font-size:30px}
+  label{font-size:14px;font-weight:600;color:var(--muted);display:grid;gap:6px}
+  input,select,textarea{font:inherit;color:var(--text);background:var(--ink);border:1px solid var(--line);border-radius:6px;padding:12px 14px;width:100%}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--hot);border-color:transparent}
+  form button{border:0;cursor:pointer}
+  .note{font-size:13px;color:var(--muted)}
+  .ok{display:none;background:rgba(124,196,255,.12);border:1px solid var(--sky);border-radius:8px;padding:12px;font-size:15px}
+
+  footer{border-top:1px solid var(--line);padding:40px 0 110px;color:var(--muted);font-size:15px}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+
+  .mobile-call{display:none}
+  @media (max-width:860px){
+    nav{display:none}
+    .split{grid-template-columns:1fr}
+    .hero{padding:56px 0 64px}
+    .hero svg.storm{opacity:.35}
+    .bar .call span{display:none}
+    .mobile-call{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:30;border-top:1px solid var(--line)}
+    .mobile-call a{text-align:center;padding:16px;font-weight:700;text-decoration:none}
+    .mobile-call a:first-child{background:var(--ink-3)} .mobile-call a:last-child{background:var(--hot);color:#111}
+    section{padding:60px 0}
+  }
+</style>
+</head>
+<body>
+
+<div class="sample">SAMPLE DESIGN · Summit Ridge Roofing is a fictional company</div>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="Summit Ridge Roofing home">
+      <svg width="38" height="30" viewBox="0 0 38 30" aria-hidden="true"><path d="M2 26 L15 8 L22 17 L26 12 L36 26" fill="none" stroke="#ff6b1a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      Summit Ridge
+    </a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a><a href="#storm">Storm Damage</a><a href="#reviews">Reviews</a><a href="#area">Service Area</a><a href="#financing">Financing</a>
+    </nav>
+    <a class="call" href="tel:+15550100142">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+      <span>(555) 010-0142</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <svg class="storm" viewBox="0 0 600 420" aria-hidden="true">
+      <defs><linearGradient id="c" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2b3a4c"/><stop offset="1" stop-color="#141c26"/></linearGradient></defs>
+      <ellipse cx="380" cy="90" rx="220" ry="70" fill="url(#c)"/>
+      <ellipse cx="250" cy="110" rx="160" ry="55" fill="#1d2835"/>
+      <path d="M330 140 L295 225 L330 225 L300 320" fill="none" stroke="#7cc4ff" stroke-width="6" stroke-linejoin="round"/>
+      <g stroke="#7cc4ff" stroke-width="2" opacity=".5"><line x1="200" y1="170" x2="185" y2="215"/><line x1="240" y1="180" x2="225" y2="225"/><line x1="420" y1="170" x2="405" y2="215"/><line x1="470" y1="160" x2="455" y2="205"/><line x1="510" y1="185" x2="495" y2="230"/></g>
+      <path d="M150 420 L320 290 L490 420" fill="#1a222d" stroke="#ff6b1a" stroke-width="8" stroke-linejoin="round"/>
+    </svg>
+    <div class="wrap">
+      <div class="eyebrow">● Storm crews available this week</div>
+      <h1>Hail hit your roof?<br><em>We'll find the damage first.</em></h1>
+      <p>Free roof inspections, insurance claim help and full replacements from a local, licensed crew. Most inspections done within 48 hours.</p>
+      <div class="ctas">
+        <a class="btn btn-hot" href="#estimate">Get a free inspection</a>
+        <a class="btn btn-ghost" href="tel:+15550100142">Call (555) 010-0142</a>
+      </div>
+      <div class="trust">
+        <div><b>4.9 ★</b>Sample rating</div>
+        <div><b>18 yrs</b>Sample experience</div>
+        <div><b>Licensed</b>& fully insured</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="storm-band" id="storm">
+    <div class="wrap">
+      <h3>Storm last night? Don't climb up there.</h3>
+      <a href="#estimate">Book a free storm check →</a>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="head"><h2>What we do</h2><p>One crew from inspection to cleanup. Every job gets a written estimate and photos of what we found.</p></div>
+      <div class="grid">
+        <article class="card feature">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff6b1a" stroke-width="2.4"><path d="M13 2 6 13h6l-1 9 7-11h-6z"/></svg></div>
+          <h3>Storm &amp; hail damage</h3><p>Free inspection, photo report and help with your insurance adjuster from start to finish.</p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff6b1a" stroke-width="2.4"><path d="M3 12 12 4l9 8M5 10v10h14V10"/></svg></div>
+          <h3>Roof replacement</h3><p>Architectural shingles, metal and flat roofs, installed with manufacturer-backed warranties.</p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff6b1a" stroke-width="2.4"><path d="M14 7l3-3 3 3-3 3M4 20l10-10"/></svg></div>
+          <h3>Leak repair</h3><p>Missing shingles, flashing and vent leaks fixed fast, often the same week you call.</p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff6b1a" stroke-width="2.4"><path d="M3 6h18l-2 5H5zM7 11v9M17 11v9"/></svg></div>
+          <h3>Gutters</h3><p>Seamless gutters and guards so water goes where it should, not into your fascia.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="head"><h2>How a storm claim works with us</h2></div>
+      <div class="steps">
+        <div class="step"><h3>Free inspection</h3><p>We check every slope and take photos you can keep.</p></div>
+        <div class="step"><h3>Claim support</h3><p>We meet your adjuster on site and point out every hit.</p></div>
+        <div class="step"><h3>New roof</h3><p>Most replacements are finished in a single day.</p></div>
+        <div class="step"><h3>Final walk</h3><p>Magnetic sweep for nails and a warranty in writing.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="head"><h2>What neighbors say</h2><p>Sample reviews shown for design purposes.</p></div>
+      <div class="reviews">
+        <div class="review"><div class="stars">★★★★★</div><p>"They found hail damage two other companies missed and handled the whole insurance call. New roof in one day."</p><small>Sample review · Ridgeview</small></div>
+        <div class="review"><div class="stars">★★★★★</div><p>"Showed me photos of every problem before quoting anything. No pressure, fair price, clean yard after."</p><small>Sample review · Stonebridge</small></div>
+        <div class="review"><div class="stars">★★★★★</div><p>"Called on a Sunday with a leak over the kitchen. They had a tarp on it that afternoon."</p><small>Sample review · Westbrook</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="area" class="alt">
+    <div class="wrap split">
+      <div>
+        <div class="head" style="margin-bottom:0"><h2>Where we work</h2><p>Local crews within about 40 miles of our shop.</p></div>
+        <div class="areas"><span>Ridgeview</span><span>Stonebridge</span><span>Westbrook</span><span>Harlow</span><span>Maple Grove</span><span>Fairhaven</span><span>Cedar Point</span></div>
+      </div>
+      <div>
+        <div class="head" style="margin-bottom:0"><h2>Why trust us</h2></div>
+        <ul class="creds">
+          <li>State-licensed roofing contractor (sample license #000000)</li>
+          <li>$2M general liability and workers' comp insurance</li>
+          <li>10-year workmanship warranty on every replacement</li>
+          <li>Manufacturer-certified installer</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="financing">
+    <div class="wrap">
+      <div class="finance">
+        <div><h2>A new roof, paid monthly</h2><p>Financing options with approved credit, so a storm doesn't wreck your budget too. Ask about payment plans during your free inspection.</p></div>
+        <a class="btn btn-hot" href="#estimate">See if you qualify</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="estimate" class="alt">
+    <div class="wrap split">
+      <div class="head">
+        <h2>Get your free inspection</h2>
+        <p>Takes 30 seconds. We'll call or text to set a time, usually within one business day.</p>
+        <p style="margin-top:24px">Prefer to talk? <a href="tel:+15550100142" style="color:var(--hot);font-weight:700">(555) 010-0142</a></p>
+      </div>
+      <form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block';">
+        <h3>Free inspection request</h3>
+        <label>Your name<input required autocomplete="name"></label>
+        <label>Phone<input required type="tel" autocomplete="tel"></label>
+        <label>Address or ZIP<input required autocomplete="postal-code"></label>
+        <label>What's going on?
+          <select><option>Storm or hail damage</option><option>Leak</option><option>Need a new roof</option><option>Gutters</option><option>Not sure</option></select>
+        </label>
+        <button class="btn btn-hot" type="submit">Request inspection</button>
+        <div class="ok" role="status">Sample design: this form doesn't send anything. On a live site it goes straight to the roofer's phone and inbox.</div>
+        <p class="note">No spam. We only use your info to contact you about your roof.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong style="color:var(--text)">Summit Ridge Roofing</strong> · fictional sample company<br>Licensed &amp; insured · Mon–Sat 7am–7pm</div>
+    <div>© 2026 · Sample website design</div>
+  </div>
+</footer>
+
+<div class="mobile-call">
+  <a href="tel:+15550100142">Call now</a>
+  <a href="#estimate">Free inspection</a>
+</div>
+</body>
+</html>
