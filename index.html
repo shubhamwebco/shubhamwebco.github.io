@@ -75,7 +75,7 @@
   .founding strong{color:var(--peach)}
 
   .about{display:grid;grid-template-columns:220px 1fr;gap:36px;align-items:center}
-  .avatar{width:220px;height:220px;border-radius:50%;background:linear-gradient(140deg,var(--peach),var(--rust));display:grid;place-items:center;color:#fff;font-weight:700;text-align:center;padding:20px}
+  .avatar{width:220px;height:220px;border-radius:50%;object-fit:cover;object-position:50% 25%;border:5px solid #fff;box-shadow:0 14px 30px -14px rgba(0,0,0,.4)}
   .about p{color:var(--muted);margin-top:12px}
 
   .contact{background:var(--navy);color:#fff;border-radius:22px;padding:48px;text-align:center}
@@ -199,7 +199,7 @@
 
   <section id="about" class="alt">
     <div class="wrap about">
-      <div class="avatar">Your photo here</div>
+      <img class="avatar" src="images/shubham.webp" alt="Shubham Rao" width="220" height="220">
       <div>
         <h2 style="font-size:34px">Hi, I'm Shubham Rao.</h2>
         <p>I build websites for roofing companies, and only roofing companies. That focus means I already know what your site needs, so you spend one 20-minute call with me and I handle the rest.</p>
@@ -213,10 +213,9 @@
       <div class="contact">
         <h2>Want to see your company on a new homepage?</h2>
         <p>Send me your company name and town. I'll put together a free concept, no cost to look and no pressure.</p>
-        <a class="btn btn-rust" href="mailto:shubhamwebco@gmail.com?subject=Homepage%20concept">Email me</a>
-        <a class="btn btn-out" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=shubhamwebco@gmail.com&amp;su=Homepage%20concept" target="_blank" rel="noopener">Open in Gmail</a>
+        <a class="btn btn-rust" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=shubhamwebco@gmail.com&amp;su=Homepage%20concept" target="_blank" rel="noopener">Open in Gmail</a>
         <p style="margin:22px auto 0;font-size:20px;color:#fff;user-select:all"><strong>shubhamwebco@gmail.com</strong></p>
-        <p style="margin:4px auto 0;font-size:14px">Button not opening anything? Copy the address above into any email app.</p>
+        <p style="margin:4px auto 0;font-size:14px">Not using Gmail? Copy the address above into any email app.</p>
       </div>
     </div>
   </section>
